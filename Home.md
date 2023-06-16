@@ -1,1 +1,1 @@
-Welcome to the SteamXD-Evaluation-Platform wiki!
+Welcome to the PerchPals-Platform wiki!
